@@ -1,0 +1,65 @@
+{
+  "menu": [
+    {
+      "url": "/admin/dashboard",
+      "name": "Dashboard",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "dasboard"
+    },
+    {
+      "url": "",
+      "name": "Home Page",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "setting",
+      "submenu": [
+        {
+          "url": "/admin/dashboard/slider",
+          "name": "Main Page",
+          "slug": "setting.slider"
+        }
+      ]
+    },
+    
+    
+    
+    {
+      "url": "/page-2",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "name": "Location Page",
+      "slug": "location",
+      "submenu": [
+        {
+          "url": "/admin/dashboard/location",
+          "name": "Locations",
+          "slug": "location.location"
+        }
+      ]
+    },
+    {
+      "url": "/admin/dashboard/themesetting",
+      "name": "Home Page css ",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "themesetting"
+    },
+    {
+      "url": "/admin/dashboard/locationcss",
+      "name": "Location Page css ",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "locationcss"
+    },
+    {
+      "url": "/admin/dashboard/privacy-and-terms",
+      "name": "privacy & terms",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "privacyandterms"
+      
+    },
+    {
+      "url": "/admin/dashboard/basicsetup",
+      "name": "basic Setup",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "setting.basic"
+    }
+    
+  ]
+}
